@@ -12,10 +12,8 @@ Powered by the [Open-Meteo API](https://open-meteo.com/) — no API key required
   - Weather icons
 - Mobile-friendly, dark-themed UI
 
-## 🖼️ Preview
-<video src="preview.mp4" width="800" height="600" controls>
-  Your browser does not support the video tag.
-</video>
+## 📱 Preview
+![App Screenshot](preview.png)
 
 ## 🛠️ Tech Stack
 - HTML5  
